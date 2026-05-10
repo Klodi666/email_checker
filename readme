@@ -1,0 +1,29 @@
+This project is a high-performance Python-based terminal utility designed for multi-stage email validation and network verification. It leverages asynchronous programming to handle bulk processing efficiently, making it a robust tool for developers and system administrators.
+## Core Functionality
+
+    Multi-Stage Validation: Checks email syntax using regex, verifies DNS MX records, and cross-references domains against a built-in blacklist of disposable email providers.
+
+    Live SMTP Probing: Performs a non-invasive handshake with remote mail servers to confirm mailbox existence without sending actual messages.
+
+    Asynchronous Architecture: Built using asyncio to allow concurrent processing of large email lists, significantly reducing total execution time.
+
+    Flexible Data Handling: Features an interactive CLI menu that supports single checks, bulk manual entry, or importing lists from external files.
+
+    Structured Output: Includes functionality to filter valid results and export final data to JSON for easy integration with other software projects.
+
+## Technical Stack
+
+    Language: Python.
+
+    Frameworks/Libraries: asyncio for concurrency, dnspython for record resolution, smtplib for server communication, and re for pattern matching.
+
+    Environment: Optimized for Linux directory structures and terminal-based workflows.
+
+
+git clone https://github.com/Klodi666/email_checker
+cd email-checker-pro
+
+pip install dnspython
+
+
+python email_checker_pro.py
